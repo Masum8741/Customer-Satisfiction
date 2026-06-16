@@ -1,0 +1,142 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+/* MAIN SECTION */
+.happy_customer{
+    min-height:100vh;
+    padding:100px 20px;
+    background: radial-gradient(circle at top, #4f46e5, #0f172a 60%);
+}
+
+/* CONTAINER */
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+/* BADGE */
+.badge{
+    display:inline-block;
+    padding:10px 20px;
+    background:rgba(255,255,255,0.1);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:50px;
+    font-size:14px;
+    backdrop-filter: blur(10px);
+}
+
+/* TITLE */
+h1{
+    font-size:55px;
+    margin-top:20px;
+    text-align:center;
+    line-height:1.2;
+}
+
+/* SUBTITLE */
+.subtitle{
+    max-width:750px;
+    margin:20px auto 60px;
+    text-align:center;
+    font-size:18px;
+    line-height:1.7;
+    opacity:0.85;
+}
+
+/* STATS GRID */
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+/* CARD */
+.card{
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.1);
+    padding:30px 20px;
+    border-radius:15px;
+    text-align:center;
+    transition:0.3s;
+    backdrop-filter: blur(10px);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    border-color:rgba(255,255,255,0.3);
+}
+
+/* COUNTER */
+.counter{
+    font-size:60px;
+    font-weight:bold;
+    color:#60a5fa;
+}
+
+/* LINE */
+.card span{
+    display:block;
+    width:70px;
+    height:3px;
+    background:#60a5fa;
+    margin:15px auto;
+    border-radius:5px;
+}
+
+/* TITLE INSIDE CARD */
+.card h3{
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+/* DESCRIPTION */
+.card p{
+    font-size:14px;
+    line-height:1.6;
+    opacity:0.8;
+}
+
+
+/* GIF Container */
+
+#gif-container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:60px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    h1{
+        font-size:40px;
+    }
+}
+
+@media(max-width:600px){
+    .stats{
+        grid-template-columns:1fr;
+    }
+
+    h1{
+        font-size:30px;
+    }
+
+    .counter{
+        font-size:45px;
+    }
+}
